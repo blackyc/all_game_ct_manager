@@ -14,6 +14,9 @@
 | Warhammer Survivors(战锤:幸存者) | Steam 11-25 构建 | WarhammerSurvivors_YC_Trainer.exe | 22 项 | - | - |
 | Bayonetta 3(猎天使魔女3) | witchtime 0.9.3 / 本体 1.2.0 | Bayonetta3_YC_RECOM补丁.7z | 27 项 | - | - |
 | Frontier Tale(开拓物语) | Build.26751033 (Steam) | FrontierTale_YC_Trainer.exe<br>FrontierTale_YC.CT | 21 项 | - | - |
+| Dawn of War IV(战争黎明4) | Build.6938.118397 (Steam) | DawnOfWar4_YC_Trainer.exe | 11 项 | - | - |
+| Sludgineers(吸吸吸有限公司) | v1.0.24 | Sludgineers_YC_Trainer_v1.0.24.exe | 8 项 | - | - |
+| Phantom Blade Zero(影之刃零) | UE4SS 4.0.0 / UE 5.7 | PBZ_WeaponUnlock_Portable_Full.zip<br>PBZ_WeaponUnlock_Portable_Only.zip<br>PBZWeaponUnlock_Full.zip<br>PBZWeaponUnlock_Only.zip | 武器 49/49 解锁（Full 版含满级+铸魂） | - | - |
 
 功能明细见 `files/<游戏>/` 内文档。
 
